@@ -12,18 +12,20 @@ This is to explain how we use labels and milestones to triage the issues. Note: 
 
 **impacts MVP**: is used to mark issues impacting the "Minimal Viable Product". The MVP is the minimal scope of API that can solve actual use cases. These issues have the highest priority.
 
+<details>
+<summary>Possible future labels for risk</summary>
 _Risk labels for impacts MVP issues_  
 **medium risk**: to further refine the "impacts MVP" issues. It indicates that the issue is moderately complex and that reaching a conclusion might take some time. These are of higher priority than issues with no risk label but are of lower priority than issues with a "high risk" label.
 
 **high risk**: to further refine the "impacts MVP" issues. It indicates that the issue is significantly complex and that reaching a conclusion might take a lot of time and effort. These are of higher priority than issues with no risk label or a "medium risk" label.
+
+</details>
 
 ### Actions
 
 **needs spec**: a decision has been made and the spec needs to be updated.
 
 **spec detail**: has no significant implications for implementers nor web developers.
-
-**decided**: to record that a decision has been made.
 
 **invalid**: when something doesn't constitute a valid issue.
 
