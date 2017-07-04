@@ -14,6 +14,7 @@ This is to explain how we use labels and milestones to triage the issues. Note: 
 
 <details>
 <summary>Possible future labels for risk</summary>
+
 _Risk labels for impacts MVP issues_  
 **medium risk**: to further refine the "impacts MVP" issues. It indicates that the issue is moderately complex and that reaching a conclusion might take some time. These are of higher priority than issues with no risk label but are of lower priority than issues with a "high risk" label.
 
